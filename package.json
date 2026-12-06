@@ -1,0 +1,27 @@
+{
+  "name": "backend_learning_lab",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "01": "tsx src/01-process-object.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PrajwalAmbekar/Backend_Learning_Lab.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/PrajwalAmbekar/Backend_Learning_Lab/issues"
+  },
+  "homepage": "https://github.com/PrajwalAmbekar/Backend_Learning_Lab#readme",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
