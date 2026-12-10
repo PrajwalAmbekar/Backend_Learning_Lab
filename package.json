@@ -9,7 +9,9 @@
     "02": "tsx src/02-crypto-module.ts",
     "03": "tsx src/03-os-module",
     "04": "tsx src/04-path-module.ts",
-    "05": "tsx src/05-timers-module.ts"
+    "05": "tsx src/05-timers-module.ts",
+    "06": "tsx src/06-callbacks-aysnc-await-promises-module"
+
   },
   "repository": {
     "type": "git",
